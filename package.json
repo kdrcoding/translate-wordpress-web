@@ -1,0 +1,21 @@
+{
+  "name": "wp-po-translate",
+  "version": "1.1.0",
+  "description": "WordPress .po/.mo translation tool — add languages, catalog seeding, parallel fill, MyMemory/Libre/DeepL/Google",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "setup": "powershell -ExecutionPolicy Bypass -File setup.ps1",
+    "audit": "node bin/audit.js",
+    "export": "node bin/export.js",
+    "extract": "node bin/extract.js",
+    "fill": "node bin/fill.js",
+    "add-lang": "node bin/add-lang.js",
+    "seed": "node bin/seed-catalog.js",
+    "import-catalog": "node bin/import-catalog.js",
+    "compile": "powershell -ExecutionPolicy Bypass -File compile.ps1"
+  },
+  "optionalDependencies": {
+    "@vitalets/google-translate-api": "^9.2.0"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "./config.schema.json",
+  "projectRoot": "../..",
+  "languagesDir": "languages",
+  "textDomain": "your-theme",
+  "stateDir": "state",
+  "catalogFile": "catalog.json",
+
+  "translate": {
+    "delayMs": 1200,
+    "fastDelayMs": 400,
+    "fastConcurrency": 3,
+    "turboConcurrency": 6,
+    "concurrency": 1,
+    "maxRetries": 4,
+    "providers": ["mymemory", "libre", "google"],
+    "email": "",
+    "googleCooldownMs": 15000,
+    "myMemoryCooldownMs": 3000,
+    "libreCooldownMs": 2000,
+    "deeplCooldownMs": 1000,
+    "libreUrl": "https://libretranslate.com",
+    "libreApiKey": "",
+    "deeplApiKey": ""
+  },
+
+  "languages": [
+    {
+      "id": "es",
+      "locale": "es_ES",
+      "myMemoryCode": "es",
+      "comment": "Spanish"
+    },
+    {
+      "id": "ru",
+      "locale": "ru_RU",
+      "myMemoryCode": "ru",
+      "comment": "Russian"
+    }
+  ]
+}
